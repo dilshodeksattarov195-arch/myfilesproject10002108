@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorsarse",
+        "uuid": 3303236,
+        "checksum": "j6rri"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
